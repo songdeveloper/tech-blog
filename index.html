@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技术文章 · 宋无极</title>
+<link rel="icon" href="/tech-blog/yun.ico">
+<style>
+  :root {
+    --bg: #F2F7F2; --surface: #FFFFFF; --text: #1F2D23;
+    --text-muted: #5C6B60; --accent: #0F766E; --border: rgba(31,45,35,.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141A16; --surface: #1C241E; --text: #E4EAE5;
+      --text-muted: #9AA89E; --accent: #5EEAD4; --border: rgba(228,234,229,.14); }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); max-width: 720px; margin: 0 auto;
+    padding: 24px 20px 64px; font: 16px/1.7 "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .crumb { font-size: 14px; color: var(--text-muted); }
+  h1 { font-size: 26px; margin: 20px 0 4px; }
+  .sub { color: var(--text-muted); font-size: 14px; }
+  .year { margin-top: 32px; font-size: 14px; font-weight: 600; color: var(--text-muted);
+    letter-spacing: .08em; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+  .post { display: flex; justify-content: space-between; gap: 16px; padding: 10px 4px;
+    border-bottom: 1px solid var(--border); color: var(--text); font-size: 15px; }
+  .post:hover { color: var(--accent); text-decoration: none; }
+  .post time { font-size: 13px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<p class="crumb"><a href="/">← 返回首页</a></p>
+<h1>技术文章</h1>
+<p class="sub">iOS / 后端开发旧文归档，2015 – 2018，共 9 篇。</p>
+
+<p class="year">2018</p>
+<a class="post" href="/tech-blog/2018/08/30/concurrency/"><span>iOS 并发编程</span><time>08-30</time></a>
+<a class="post" href="/tech-blog/2018/05/17/automate/"><span>iOS 自动化测试工具安装</span><time>05-17</time></a>
+<a class="post" href="/tech-blog/2018/03/30/runloop/"><span>iOS 中的 RunLoop && Autorelease</span><time>03-30</time></a>
+
+<p class="year">2017</p>
+<a class="post" href="/tech-blog/2017/08/29/php/"><span>Mac 配置 Nginx, php-fpm, laravel 开发环境</span><time>08-29</time></a>
+<a class="post" href="/tech-blog/2017/03/29/shadowsocks/"><span>ubuntu 安装 shadowsocks</span><time>03-29</time></a>
+<a class="post" href="/tech-blog/2017/01/04/audio/"><span>iOS 开发中的音视频</span><time>01-04</time></a>
+
+<p class="year">2016</p>
+<a class="post" href="/tech-blog/2016/10/03/dylib/"><span>iOS 中的 dylib</span><time>10-03</time></a>
+
+<p class="year">2015</p>
+<a class="post" href="/tech-blog/2015/09/03/optimization/"><span>iOS 程序优化</span><time>09-03</time></a>
+<a class="post" href="/tech-blog/2015/06/22/category/"><span>OC 中的 category</span><time>06-22</time></a>
+
+</body>
+</html>
